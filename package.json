@@ -1,0 +1,32 @@
+{
+  "name": "poc-mensageria-bullmq",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "worker": "ts-node src/queue/consumer.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jose-Alberto-Rodrigues-Neto/poc-mensageria-bullmq.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jose-Alberto-Rodrigues-Neto/poc-mensageria-bullmq/issues"
+  },
+  "homepage": "https://github.com/Jose-Alberto-Rodrigues-Neto/poc-mensageria-bullmq#readme",
+  "dependencies": {
+    "bullmq": "^5.61.0",
+    "dotenv": "^17.2.3",
+    "ioredis": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
